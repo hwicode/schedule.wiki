@@ -86,7 +86,7 @@
 
 <br>
 
-## 프로젝트 
+## 기타
 
 [프로젝트 설계 과정](https://hwicode.tistory.com/entry/%EA%B3%84%ED%9A%8D%ED%91%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84-%EA%B3%BC%EC%A0%95-1)
 
