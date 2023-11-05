@@ -1,1 +1,52 @@
-Welcome to the schedule wiki!
+## 패키지 의존성
+
+<img src="https://github.com/hwicode/schedule/assets/95541996/f23a7b3c-374e-4457-af6a-c27b1d541ef3" width="600" height="400">
+
+<br>
+
+참고 : 점선은 인터페이스 구현
+
+<br><br>
+
+## 프로젝트 목표
+
+- 나 자신에 대한 정보를 기록하기 위한 계획표를 작성하는 것이 목표입니다.
+- DDD를 이용해서 코드들의 응집도를 높이고 결합도를 낮출 것입니다.
+- 객체지향적인 코드를 작성하고 클린 코드를 작성할 것입니다.
+- 코드를 작성하자마자 테스트를 작성할 것 입니다.
+- 프로젝트를 진행하면서 했던 고민 사항들 이슈에 기록할 것입니다.(concern 태그가 붙어 있습니다.)
+
+<br><br>
+
+## 프로젝트 주요 고민
+
+#### DDD
+- 애그리게잇을 어떻게 구성해야 할지
+- [애그리게잇 양방향 의존성 제거](https://github.com/hwicode/schedule/issues/105)
+- [하나의 DB 테이블에 여러 개의 엔티티 매핑](https://github.com/hwicode/schedule/issues/29)
+- [하나의 바운디드 컨텍스트를 둘로 나눠야 하는 지에 대한 고민](https://github.com/hwicode/schedule/issues/65)
+- [애플리케이션 레이어의 클래스들을 역할에 맞게 분리](https://github.com/hwicode/schedule/issues/70)
+
+#### 객체지향
+- [전략 패턴을 통해 외래키 제약 조건을 제거하는 로직 구현](https://github.com/hwicode/schedule/issues/101)
+- [변경 가능성이 있는 서비스 레이어에 인터페이스 적용](https://github.com/hwicode/schedule/issues/36)
+- [컨트롤러에서 요청 받은 DTO를 서비스에서도 사용해도 될까?](https://github.com/hwicode/schedule/issues/16)
+
+#### JPA
+
+- [프록시 객체로 인해 발생한 문제](https://github.com/hwicode/schedule/issues/111)
+- 테스트에서 @Transactional 없앰
+- [osiv 설정 false로 변경](https://github.com/hwicode/schedule/issues/12)
+- [default_batch_fetch_size를 추가 과정](https://github.com/hwicode/schedule/issues/14)
+- [JPA를 사용하지 않고 JDBC를 통해 테이블을 직접 조회](https://github.com/hwicode/schedule/issues/120)
+
+#### 글로벌 예외 처리
+- [ResponseEntityExceptionHandler 클래스 중 몇 가지 메서드만 오버라이드한 이유](https://github.com/hwicode/schedule/issues/22)
+- [데이터 베이스 예외 처리 추가]
+
+#### 성능
+- DB 인덱스
+- DB 페이징, 키워드 검색
+- 글로벌 예외 처리
+
+
