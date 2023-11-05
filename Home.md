@@ -27,10 +27,14 @@
 - [하나의 바운디드 컨텍스트를 둘로 나눠야 하는 지에 대한 고민](https://github.com/hwicode/schedule/issues/65)
 - [애플리케이션 레이어의 클래스들을 역할에 맞게 분리](https://github.com/hwicode/schedule/issues/70)
 
+<br>
+
 #### 객체지향
 - [전략 패턴을 통해 외래키 제약 조건을 제거하는 로직 구현](https://github.com/hwicode/schedule/issues/101)
 - [변경 가능성이 있는 서비스 레이어에 인터페이스 적용](https://github.com/hwicode/schedule/issues/36)
 - [컨트롤러에서 요청 받은 DTO를 서비스에서도 사용해도 될까?](https://github.com/hwicode/schedule/issues/16)
+
+<br>
 
 #### JPA
 
@@ -40,9 +44,13 @@
 - [default_batch_fetch_size를 추가 과정](https://github.com/hwicode/schedule/issues/14)
 - [JPA를 사용하지 않고 JDBC를 통해 테이블을 직접 조회](https://github.com/hwicode/schedule/issues/120)
 
+<br>
+
 #### 글로벌 예외 처리
 - [ResponseEntityExceptionHandler 클래스 중 몇 가지 메서드만 오버라이드한 이유](https://github.com/hwicode/schedule/issues/22)
 - [DB에서 에러가 발생했을 때, 사용자에게 알려줘야 하는 에러는 무엇일까?](https://github.com/hwicode/schedule/issues/88)
+
+<br>
 
 #### 성능
 - [DB 인덱스 정리](https://github.com/hwicode/schedule/issues/128)
