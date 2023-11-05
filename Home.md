@@ -58,4 +58,32 @@
 - [CalendarProviderSerice를 생성한 이유](https://github.com/hwicode/schedule/issues/80)
 - [ReviewDate를 생성한 이유](https://github.com/hwicode/schedule/issues/107)
 
+<br><br>
 
+## 테이블에 매핑된 엔티티
+
+#### daily_schedule에 매핑된 엔티티들
+
+![daily_schedule](https://github.com/hwicode/schedule/assets/95541996/a3746ca2-adab-4e0c-8c01-5e53e50d51be)
+
+<br>
+
+#### task에 매핑된 엔티티들
+
+![task](https://github.com/hwicode/schedule/assets/95541996/5e440670-87aa-493e-be3e-b5526eacdf7a)
+
+<br>
+
+#### sub_task에 매핑된 엔티티들
+
+![sub_task](https://github.com/hwicode/schedule/assets/95541996/fe6c5b49-4942-4354-a701-b35a09856510)
+
+<br>
+
+## ERD
+
+<img src="https://github.com/hwicode/schedule/assets/95541996/2e3141a2-f89c-4d17-98e0-1b9026557491" width="800" height="600">
+
+<br>
+
+## 프로젝트 설계 과정
