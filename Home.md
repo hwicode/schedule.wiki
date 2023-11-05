@@ -86,4 +86,10 @@
 
 <br>
 
-## 프로젝트 설계 과정
+## 프로젝트 
+
+[프로젝트 설계 과정](https://hwicode.tistory.com/entry/%EA%B3%84%ED%9A%8D%ED%91%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84-%EA%B3%BC%EC%A0%95-1)
+
+[프로젝트를 만들게 된 계기, 목적, 기능 설명 글](https://github.com/hwicode/schedule/tree/develop)
+
+[User Story](https://github.com/hwicode/schedule/issues/5)
