@@ -35,18 +35,19 @@
 #### JPA
 
 - [프록시 객체로 인해 발생한 문제](https://github.com/hwicode/schedule/issues/111)
-- 테스트에서 @Transactional 없앰
+- [테스트에서 @Transactional 없애게 된 이유](https://github.com/hwicode/schedule/issues/26)
 - [osiv 설정 false로 변경](https://github.com/hwicode/schedule/issues/12)
 - [default_batch_fetch_size를 추가 과정](https://github.com/hwicode/schedule/issues/14)
 - [JPA를 사용하지 않고 JDBC를 통해 테이블을 직접 조회](https://github.com/hwicode/schedule/issues/120)
 
 #### 글로벌 예외 처리
 - [ResponseEntityExceptionHandler 클래스 중 몇 가지 메서드만 오버라이드한 이유](https://github.com/hwicode/schedule/issues/22)
-- [데이터 베이스 예외 처리 추가]
+- [DB에서 에러가 발생했을 때, 사용자에게 알려줘야 하는 에러는 무엇일까?](https://github.com/hwicode/schedule/issues/88)
 
 #### 성능
-- DB 인덱스
-- DB 페이징, 키워드 검색
-- 글로벌 예외 처리
+- [DB 인덱스 정리](https://github.com/hwicode/schedule/issues/128)
+- [DB 페이징](https://github.com/hwicode/schedule/issues/123)
+- [CalendarProviderSerice를 생성한 이유](https://github.com/hwicode/schedule/issues/80)
+- [ReviewDate를 생성한 이유](https://github.com/hwicode/schedule/issues/107)
 
 
