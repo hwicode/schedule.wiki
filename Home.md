@@ -64,19 +64,19 @@
 
 #### daily_schedule에 매핑된 엔티티들
 
-![daily_schedule](https://github.com/hwicode/schedule/assets/95541996/a3746ca2-adab-4e0c-8c01-5e53e50d51be)
+<img src="https://github.com/hwicode/schedule/assets/95541996/a3746ca2-adab-4e0c-8c01-5e53e50d51be" width="600" height="400">
 
 <br>
 
 #### task에 매핑된 엔티티들
 
-![task](https://github.com/hwicode/schedule/assets/95541996/5e440670-87aa-493e-be3e-b5526eacdf7a)
+<img src="https://github.com/hwicode/schedule/assets/95541996/5e440670-87aa-493e-be3e-b5526eacdf7a" width="600" height="400">
 
 <br>
 
 #### sub_task에 매핑된 엔티티들
 
-![sub_task](https://github.com/hwicode/schedule/assets/95541996/fe6c5b49-4942-4354-a701-b35a09856510)
+<img src="https://github.com/hwicode/schedule/assets/95541996/fe6c5b49-4942-4354-a701-b35a09856510" width="600" height="400">
 
 <br>
 
