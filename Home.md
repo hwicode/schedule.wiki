@@ -48,11 +48,11 @@
 
 #### JPA
 
+- [JPA를 사용하지 않고 JDBC를 통해 테이블을 직접 조회](https://github.com/hwicode/schedule/issues/120)
 - [프록시 객체로 인해 발생한 문제](https://github.com/hwicode/schedule/issues/111)
 - [테스트에서 @Transactional 없애게 된 이유](https://github.com/hwicode/schedule/issues/26)
 - [osiv 설정 false로 변경](https://github.com/hwicode/schedule/issues/12)
 - [default_batch_fetch_size를 추가 과정](https://github.com/hwicode/schedule/issues/14)
-- [JPA를 사용하지 않고 JDBC를 통해 테이블을 직접 조회](https://github.com/hwicode/schedule/issues/120)
 
 <br>
 
