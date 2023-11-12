@@ -80,19 +80,19 @@
 
 #### task에 매핑된 엔티티들
 
-<img src="https://github.com/hwicode/schedule/assets/95541996/5e440670-87aa-493e-be3e-b5526eacdf7a" width="600" height="400">
+<img src="https://github.com/hwicode/schedule/assets/95541996/5e440670-87aa-493e-be3e-b5526eacdf7a" width="600" height="300">
 
 <br>
 
 #### sub_task에 매핑된 엔티티들
 
-<img src="https://github.com/hwicode/schedule/assets/95541996/fe6c5b49-4942-4354-a701-b35a09856510" width="600" height="400">
+<img src="https://github.com/hwicode/schedule/assets/95541996/fe6c5b49-4942-4354-a701-b35a09856510" width="600" height="300">
 
 <br>
 
 ## ERD
 
-<img src="https://github.com/hwicode/schedule/assets/95541996/2e3141a2-f89c-4d17-98e0-1b9026557491" width="800" height="600">
+<img src="https://github.com/hwicode/schedule/assets/95541996/2e3141a2-f89c-4d17-98e0-1b9026557491" width="800" height="500">
 
 <br>
 
