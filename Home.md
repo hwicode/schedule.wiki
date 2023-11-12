@@ -10,7 +10,7 @@
 
 ## 패키지 의존성
 
-<img src="https://github.com/hwicode/schedule/assets/95541996/f23a7b3c-374e-4457-af6a-c27b1d541ef3" width="600" height="350">
+<img src="https://github.com/hwicode/schedule/assets/95541996/f23a7b3c-374e-4457-af6a-c27b1d541ef3" width="600" height="300">
 
 <br>
 
