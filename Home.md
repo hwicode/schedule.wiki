@@ -74,7 +74,7 @@
 
 #### daily_schedule에 매핑된 엔티티들
 
-<img src="https://github.com/hwicode/schedule/assets/95541996/a3746ca2-adab-4e0c-8c01-5e53e50d51be" width="600" height="400">
+<img src="https://github.com/hwicode/schedule/assets/95541996/a3746ca2-adab-4e0c-8c01-5e53e50d51be" width="600" height="300">
 
 <br>
 
