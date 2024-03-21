@@ -6,7 +6,7 @@
 
 [User Story](https://github.com/hwicode/schedule/issues/5)
 
-[프로젝트의 프론트 뷰 생성 중](https://github.com/hwicode/scheule-front)
+[프로젝트의 프론트 뷰](https://github.com/hwicode/scheule-front)
 
 <br><br>
 
