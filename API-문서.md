@@ -36,6 +36,9 @@ refreshToken=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6InJlZnJlc2hUb2tlbiIsIm
 
 <br><br>
 
-#### OAuth2.0 code로 로그인 요청
+#### refresh token을 통해 access token 재발급 요청
 
-**POST** &nbsp; /oauth2/{oauthProvider}/callback
+**POST** &nbsp; /auth/token
+
++ request
+    + 
