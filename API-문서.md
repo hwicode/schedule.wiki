@@ -30,9 +30,10 @@
 + response
    + 200 OK
    + response header
-      + Authorization : Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NjczNzIxLCJleHAiOjE3MTU2NzM3MzEsInVzZXJJZCI6MX0.YaDUCiuhTjfQhI1U9hp8vNP0CPddJTU1q8BDPnEdqRI
-      + Set-Cookie : 
-refreshToken=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6InJlZnJlc2hUb2tlbiIsImlhdCI6MTcxNTY3MzcyMSwiZXhwIjoxNzE1NjczNzMxLCJ1c2VySWQiOjF9.ND2F31Xoga4LRAAc0aBXg8Texif6m-obZRqcKoyuywU; Path=/auth; Max-Age=10; Expires=Tue, 14 May 2024 08:02:12 GMT; HttpOnly; SameSite=Strict
+      + Authorization 
+         + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NjczNzIxLCJleHAiOjE3MTU2NzM3MzEsInVzZXJJZCI6MX0.YaDUCiuhTjfQhI1U9hp8vNP0CPddJTU1q8BDPnEdqRI
+      + Set-Cookie
+         + refreshToken=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6InJlZnJlc2hUb2tlbiIsImlhdCI6MTcxNTY3MzcyMSwiZXhwIjoxNzE1NjczNzMxLCJ1c2VySWQiOjF9.ND2F31Xoga4LRAAc0aBXg8Texif6m-obZRqcKoyuywU; Path=/auth; Max-Age=10; Expires=Tue, 14 May 2024 08:02:12 GMT; HttpOnly; SameSite=Strict
 
 <br><br>
 
@@ -41,4 +42,34 @@ refreshToken=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6InJlZnJlc2hUb2tlbiIsIm
 **POST** &nbsp; /auth/token
 
 + request
-    + 
+    + Cookie
+       + refreshToken=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6InJlZnJlc2hUb2tlbiIsImlhdCI6MTcxNTc1NjM1MiwiZXhwIjoxNzE1NzU2MzYyLCJ1c2VySWQiOjF9.VBX618_ReHihWCdCeKonJLHxJVnmAblAxWYk062j6Hk
+
+
++ response
+   + 200 OK
+   + response header
+      + Authorization 
+         + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NjczNzIxLCJleHAiOjE3MTU2NzM3MzEsInVzZXJJZCI6MX0.YaDUCiuhTjfQhI1U9hp8vNP0CPddJTU1q8BDPnEdqRI
+      + Set-Cookie
+         + refreshToken=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6InJlZnJlc2hUb2tlbiIsImlhdCI6MTcxNTY3MzcyMSwiZXhwIjoxNzE1NjczNzMxLCJ1c2VySWQiOjF9.ND2F31Xoga4LRAAc0aBXg8Texif6m-obZRqcKoyuywU; Path=/auth; Max-Age=10; Expires=Tue, 14 May 2024 08:02:12 GMT; HttpOnly; SameSite=Strict
+
+<br><br>
+
+#### 로그아웃 요청
+
+**POST** &nbsp; /auth/logout
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+    + Cookie
+       + refreshToken=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6InJlZnJlc2hUb2tlbiIsImlhdCI6MTcxNTc1NjM1MiwiZXhwIjoxNzE1NzU2MzYyLCJ1c2VySWQiOjF9.VBX618_ReHihWCdCeKonJLHxJVnmAblAxWYk062j6Hk
+
+
++ response
+   + 200 OK
+   + response header
+      + Set-Cookie
+         + refreshToken=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6InJlZnJlc2hUb2tlbiIsImlhdCI6MTcxNTc1Nzg5NiwiZXhwIjoxNzE1NzU3OTA2LCJ1c2VySWQiOjF9.hZ9KY0BsOpJTZSerakXC4sg0abMrl4dIiMzH3OUVqSQ; Path=/auth; Max-Age=0; Expires=Thu, 01 Jan 1970 00:00:00 GMT; HttpOnly; SameSite=Strict
+
