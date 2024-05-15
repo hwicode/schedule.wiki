@@ -73,3 +73,14 @@
       + Set-Cookie
          + refreshToken=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6InJlZnJlc2hUb2tlbiIsImlhdCI6MTcxNTc1Nzg5NiwiZXhwIjoxNzE1NzU3OTA2LCJ1c2VySWQiOjF9.hZ9KY0BsOpJTZSerakXC4sg0abMrl4dIiMzH3OUVqSQ; Path=/auth; Max-Age=0; Expires=Thu, 01 Jan 1970 00:00:00 GMT; HttpOnly; SameSite=Strict
 
+<br><br>
+
+## 캘린더
+
+#### 캘린더에 이번달을 추가하는 요청
+
+**POST** &nbsp; /calendars
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
