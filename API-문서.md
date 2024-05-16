@@ -248,3 +248,28 @@
 
 <br><br>
 
+#### 목표에 서브 목표를 추가하는 요청
+
+**POST** &nbsp; /goals/{goalId}/sub-goals
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "subGoalName": "서브 목표"
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{
+    "subGoalId":7,
+    "subGoalName": "서브 목표"
+}
+```
+
+<br><br>
