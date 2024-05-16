@@ -343,3 +343,42 @@
 ```
 
 <br><br>
+
+#### 목표의 진행 상태를 변경하는 요청
+
+**PATCH** &nbsp; /goals/{goalId}/status
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "goalStatus": "DONE"
+}
+```
+
++ response
+   + 200 Ok
+
+```json
+{
+    "goalId":4,
+    "goalStatus":"DONE"
+}
+```
+
+<br><br>
+
+#### 목표를 삭제하는 요청
+
+**DELETE** &nbsp; /goals/{goalId}
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 204 No Content
+
+<br><br>
