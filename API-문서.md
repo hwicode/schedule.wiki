@@ -77,10 +77,55 @@
 
 ## 캘린더
 
-#### 캘린더에 이번달을 추가하는 요청
+#### 캘린더에 이번 달을 추가하는 요청
 
 **POST** &nbsp; /calendars
 
 + request
     + Authorization 
         + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "yearMonth": "2024-05"
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{
+    "calendarId":2,
+    "yearMonth":"2024-05"
+}
+```
+
+<br><br>
+
+#### 캘린더에 이번 달 목표를 추가하는 요청
+
+**POST** &nbsp; /calendars/goals
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "goalName": "목표",
+    "yearMonths": ["2024-05", "2024-06", "2024-07]
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{
+    "goalId":2,
+    "goalName":"목표"
+}
+```
+
+<br><br>
