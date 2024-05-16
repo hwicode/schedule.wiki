@@ -221,6 +221,45 @@
 
 <br><br>
 
+#### 목표의 진행 상태를 변경하는 요청
+
+**PATCH** &nbsp; /goals/{goalId}/status
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "goalStatus": "DONE"
+}
+```
+
++ response
+   + 200 Ok
+
+```json
+{
+    "goalId":4,
+    "goalStatus":"DONE"
+}
+```
+
+<br><br>
+
+#### 목표를 삭제하는 요청
+
+**DELETE** &nbsp; /goals/{goalId}
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 204 No Content
+
+<br><br>
+
 #### 일주일 간 몇 일 공부하는 지를 변경하는 요청
 
 **PATCH** &nbsp; /calendars/{calendarId}/weeklyStudyDate
@@ -301,21 +340,6 @@
 
 <br><br>
 
-#### 서브 목표를 삭제하는 요청
-
-**DELETE** &nbsp; /goals/{goalId}/sub-goals
-
-+ request
-    + query param 
-        + subGoalName=서브 목표
-    + Authorization 
-        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
-
-+ response
-   + 204 No Content
-
-<br><br>
-
 #### 서브 목표의 진행 상태를 변경하는 요청
 
 **PATCH** &nbsp; /goals/{goalId}/sub-goals/{subGoalId}/status
@@ -344,37 +368,14 @@
 
 <br><br>
 
-#### 목표의 진행 상태를 변경하는 요청
 
-**PATCH** &nbsp; /goals/{goalId}/status
+#### 서브 목표를 삭제하는 요청
 
-+ request
-    + Authorization 
-        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
-
-```json
-{
-    "goalStatus": "DONE"
-}
-```
-
-+ response
-   + 200 Ok
-
-```json
-{
-    "goalId":4,
-    "goalStatus":"DONE"
-}
-```
-
-<br><br>
-
-#### 목표를 삭제하는 요청
-
-**DELETE** &nbsp; /goals/{goalId}
+**DELETE** &nbsp; /goals/{goalId}/sub-goals
 
 + request
+    + query param 
+        + subGoalName=서브 목표
     + Authorization 
         + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
 
