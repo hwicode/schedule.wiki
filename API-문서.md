@@ -97,13 +97,26 @@
     "weeklyStudyDate": 5,
     "goalResponses": [
         {
-            "id": 4,
+            "id": 5,
             "name": "목표1",
             "goalStatus": "TODO",
-            "subGoalResponses": []
+            "subGoalResponses": [
+                {
+                    "id": 9,
+                    "name": "서브 목표1",
+                    "subGoalStatus": "TODO",
+                    "goalId": 5
+                },
+                {
+                    "id": 10,
+                    "name": "서브 목표2",
+                    "subGoalStatus": "TODO",
+                    "goalId": 5
+                }
+            ]
         },
         {
-            "id": 5,
+            "id": 6,
             "name": "목표2",
             "goalStatus": "TODO",
             "subGoalResponses": []
