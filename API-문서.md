@@ -98,13 +98,13 @@
     "goalResponses": [
         {
             "id": 4,
-            "name": "ㅁ",
+            "name": "목표1",
             "goalStatus": "TODO",
             "subGoalResponses": []
         },
         {
             "id": 5,
-            "name": "ㅈㄷ",
+            "name": "목표2",
             "goalStatus": "TODO",
             "subGoalResponses": []
         }
