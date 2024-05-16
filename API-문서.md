@@ -25,7 +25,7 @@
 + request
    + oauthProvider : GOOGLE
    + query param : authorization code
-       + code : WYKbrKP2VnZT1jQmVQsPuvhpRyDf4Db9J_4cFzYj7rgEF6ex9ym15mR4xTF1EAaez4fyIwo9dRkAAAF7qiJ20g
+       + code=WYKbrKP2VnZT1jQmVQsPuvhpRyDf4Db9J_4cFzYj7rgEF6ex9ym15mR4xTF1EAaez4fyIwo9dRkAAAF7qiJ20g
 
 + response
    + 200 OK
@@ -271,5 +271,47 @@
     "subGoalName": "서브 목표"
 }
 ```
+
+<br><br>
+
+#### 서브 목표의 이름을 변경하는 요청
+
+**PATCH** &nbsp; /goals/{goalId}/sub-goals/{subGoalId}/name
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "subGoalName": "서브 목표",
+    "newSubGoalName":"새로운 서브 목표"
+}
+```
+
++ response
+   + 200 Ok
+
+```json
+{
+    "goalId":4,
+    "newSubGoalName":"새로운 서브 목표"
+}
+```
+
+<br><br>
+
+#### 서브 목표를 삭제하는 요청
+
+**DELETE** &nbsp; /goals/{goalId}/sub-goals
+
++ request
+    + query param 
+        + subGoalName=서브 목표
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 204 No Content
 
 <br><br>
