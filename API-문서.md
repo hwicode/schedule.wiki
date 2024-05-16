@@ -315,3 +315,31 @@
    + 204 No Content
 
 <br><br>
+
+#### 서브 목표의 진행 상태를 변경하는 요청
+
+**PATCH** &nbsp; /goals/{goalId}/sub-goals/{subGoalId}/status
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "subGoalName": "서브 목표",
+    "subGoalStatus": "DONE"
+}
+```
+
++ response
+   + 200 Ok
+
+```json
+{
+    "subGoalName": "서브 목표",
+    "modifiedGoalStatus": "PROGRESS",
+    "modifiedSubGoalStatus": "DONE"
+}
+```
+
+<br><br>
