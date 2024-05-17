@@ -585,3 +585,30 @@
 ```
 
 <br><br>
+
+#### 과제의 어려움 점수를 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/daily-todo-lists/{dailyToDoListId}/tasks/{taskId}/difficulty
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "taskName": "과제",
+    "difficulty": "HARD"
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "taskName":"과제",
+    "modifiedDifficulty":"HARD"
+}
+```
+
+<br><br>
