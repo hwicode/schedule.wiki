@@ -474,7 +474,7 @@
     "totalLearningTime": 680,
     "emoji": "NOT_BAD",
     "mainTagName": "Java1",
-    "review": null,
+    "review": "",
     "taskQueryResponses": []
 }
 ```
