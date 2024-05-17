@@ -537,8 +537,8 @@
 
 ```json
 {
-    "taskId":7,
-    "taskName":"과제"
+    "taskId": 7,
+    "taskName": "과제"
 }
 ```
 
@@ -579,8 +579,8 @@
 
 ```json
 {
-    "taskName":"과제",
-    "modifiedTaskStatus":"PROGRESS"
+    "taskName": "과제",
+    "modifiedTaskStatus": "PROGRESS"
 }
 ```
 
@@ -606,8 +606,35 @@
 
 ```json
 {
-    "taskName":"과제",
-    "modifiedDifficulty":"HARD"
+    "taskName": "과제",
+    "modifiedDifficulty": "HARD"
+}
+```
+
+<br><br>
+
+#### 과제의 이름을 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/daily-todo-lists/{dailyToDoListId}/tasks/{taskId}/name
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "taskName": "과제",
+    "newTaskName": "새로운 과제"
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "dailyToDoListId": 18,
+    "newTaskName": "새로운 과제"
 }
 ```
 
