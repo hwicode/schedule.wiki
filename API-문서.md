@@ -480,3 +480,108 @@
 ```
 
 <br><br>
+
+#### 오늘의 계획표를 생성하는 요청
+
+**POST** &nbsp; /daily-todo-lists
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "date": "2024-05-17"
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{
+    "id": 18,
+    "yearAndMonthAndDay": "2024-05-17",
+    "totalDifficultyScore": 0,
+    "todayDonePercent": 0,
+    "totalLearningTime": 0,
+    "emoji": "NOT_BAD",
+    "mainTagName": null,
+    "review": null,
+    "taskQueryResponses": []
+}
+```
+
+<br><br>
+
+#### 계획표에 과제를 추가하는 요청
+
+**POST** &nbsp; /dailyschedule/daily-todo-lists/{dailyToDoListId}/tasks
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{   
+    "dailyToDoListId": 18,
+    "taskName": "과제",
+    "difficulty": "NORMAL",
+    "priority": "SECOND",
+    "importance": "SECOND"
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{
+    "taskId":7,
+    "taskName":"과제"
+}
+```
+
+<br><br>
+
+#### 과제를 삭제하는 요청
+
+**DELETE** &nbsp; /dailyschedule/daily-todo-lists/{dailyToDoListId}/tasks/{taskId}
+
++ request
+    + query param 
+        + taskName=과제
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 204 No Content
+
+<br><br>
+
+#### 과제의 상태를 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/daily-todo-lists/{dailyToDoListId}/tasks/{taskId}/status
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "taskName": "과제",
+    "taskStatus": "PROGRESS"
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "taskName":"과제",
+    "modifiedTaskStatus":"PROGRESS"
+}
+```
+
+<br><br>
