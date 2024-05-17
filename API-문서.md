@@ -639,3 +639,46 @@
 ```
 
 <br><br>
+
+#### 과제에 서브 과제를 추가하는 요청
+
+**POST** &nbsp; /dailyschedule/daily-todo-lists/{dailyToDoListId}/tasks/{taskId}/subtasks
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "taskName": "과제", 
+    "subTaskName": "서브 과제"
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{
+    "subTaskId": 6,
+    "subTaskName": "서브 과제"
+}
+```
+
+<br><br>
+
+#### 서브 과제를 삭제하는 요청
+
+**DELETE** &nbsp; /dailyschedule/daily-todo-lists/{dailyToDoListId}/tasks/{taskId}/subtasks/{subTaskId}
+
++ request
+    + query param 
+        + taskName=과제
+        + subTaskName=서브 과제
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 204 No Content
+
+<br><br>
