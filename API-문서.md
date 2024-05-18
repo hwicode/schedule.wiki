@@ -1721,11 +1721,9 @@
 
 #### 학습 주제를 삭제하는 요청
 
-**DELETE** &nbsp; /dailyschedule/learning-times/{learningTimeId}
+**DELETE** &nbsp; /dailyschedule/learning-times/{learningTimeId}/subject
 
 + request
-    + query param 
-        + startTime=2023-11-30T15:00:10
     + Authorization 
         + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
 
