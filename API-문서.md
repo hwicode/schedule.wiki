@@ -543,6 +543,8 @@
 
 <br><br>
 
+## 계획표-과제
+
 #### 계획표에 과제를 추가하는 요청
 
 **POST** &nbsp; /dailyschedule/daily-todo-lists/{dailyToDoListId}/tasks
@@ -796,6 +798,8 @@
 
 <br><br>
 
+## 복습 주기
+
 #### 복습 주기를 조회하는 요청
 
 **GET** &nbsp; /dailyschedule/review-cycles
@@ -956,6 +960,8 @@
 
 <br><br>
 
+## 계획표-태그
+
 #### 계획표의 태그들을 조회하는 요청
 
 **GET** &nbsp; /dailyschedule/daily-tag-lists
@@ -1051,6 +1057,8 @@
 ```
 
 <br><br>
+
+## 계획표-메모
 
 #### 계획표의 메모들을 조회하는 요청
 
@@ -1303,6 +1311,38 @@
 
 <br><br>
 
+#### 전체 태그를 조회하는 요청
+
+**GET** &nbsp; /search/memos
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 200 OK
+
+```json
+[
+    {
+        "id": 1,
+        "name": "태그"
+    },
+    {
+        "id": 2,
+        "name": "Java"
+    },
+    {
+        "id": 3,
+        "name": "Spring"
+    }
+]
+```
+
+<br><br>
+
+## 태그-검색
+
 #### 특정 태그를 가진 계획표를 검색하는 요청
 
 **GET** &nbsp; /search/daily-tag-lists
@@ -1427,36 +1467,6 @@
         "id": 3,
         "text": "ifnsifejsmfkdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndwwwwwdn",
         "userId": 1
-    }
-]
-```
-
-<br><br>
-
-#### 전체 태그를 조회하는 요청
-
-**GET** &nbsp; /search/memos
-
-+ request
-    + Authorization 
-        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
-
-+ response
-   + 200 OK
-
-```json
-[
-    {
-        "id": 1,
-        "name": "태그"
-    },
-    {
-        "id": 2,
-        "name": "Java"
-    },
-    {
-        "id": 3,
-        "name": "Spring"
     }
 ]
 ```
@@ -1642,7 +1652,7 @@
 
 <br><br>
 
-#### 학습 주제를 직접 입력하는 방식으로 변경하는 요청
+#### 학습 주제를 직접 입력해서 변경하는 요청
 
 **PATCH** &nbsp; /dailyschedule/learning-times/{learningTimeId}/subject
 
