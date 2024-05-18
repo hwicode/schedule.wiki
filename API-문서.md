@@ -183,7 +183,6 @@
 
 + 필드에 올 수 있는 값
     + emoji: GOOD, NOT_BAD, BAD
-    + difficulty: EASY, NORMAL, HARD
 
 <br><br>
 
