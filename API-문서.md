@@ -1640,3 +1640,96 @@
    + 204 No Content
 
 <br><br>
+
+#### 학습 주제를 직접 입력하는 방식으로 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/learning-times/{learningTimeId}/subject
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "newSubject": "새로운 주제"
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "learningTimeId": 10,
+    "newSubject": "새로운 주제"
+}
+```
+
+<br><br>
+
+#### 학습 주제를 특정 과제로 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/learning-times/{learningTimeId}/subject-of-task
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "subjectOfTaskId": 7
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "learningTimeId": 10,
+    "newSubject": "과제"
+}
+```
+
+<br><br>
+
+#### 학습 주제를 특정 서브 과제로 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/learning-times/{learningTimeId}/subject-of-subtask
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "subjectOfSubTaskId": 6
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "learningTimeId": 10,
+    "newSubject": "서브 과제"
+}
+```
+
+<br><br>
+
+#### 학습 주제를 삭제하는 요청
+
+**DELETE** &nbsp; /dailyschedule/learning-times/{learningTimeId}
+
++ request
+    + query param 
+        + startTime=2023-11-30T15:00:10
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 204 No Content
+
+<br><br>
