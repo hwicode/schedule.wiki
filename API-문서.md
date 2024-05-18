@@ -954,3 +954,55 @@
    + 204 No Content
 
 <br><br>
+
+#### 계획표의 태그들을 조회하는 요청
+
+**GET** &nbsp; /dailyschedule/calendar/daily-todo-lists
+
++ request
+    + query param 
+        + yearMonth=2024-05
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 200 OK
+
+```json
+[
+    {
+        "id": 1,
+        "yearAndMonthAndDay": "2023-11-01",
+        "totalDifficultyScore": 14,
+        "todayDonePercent": 75,
+        "emoji": "NOT_BAD",
+        "mainTagName": "Java1"
+    },
+    {
+        "id": 2,
+        "yearAndMonthAndDay": "2023-11-02",
+        "totalDifficultyScore": 12,
+        "todayDonePercent": 65,
+        "emoji": "NOT_BAD",
+        "mainTagName": "Java2"
+    },
+    {
+        "id": 3,
+        "yearAndMonthAndDay": "2023-11-03",
+        "totalDifficultyScore": 13,
+        "todayDonePercent": 85,
+        "emoji": "NOT_BAD",
+        "mainTagName": "Java3"
+    },
+    {
+        "id": 4,
+        "yearAndMonthAndDay": "2023-11-04",
+        "totalDifficultyScore": 12,
+        "todayDonePercent": 100,
+        "emoji": "NOT_BAD",
+        "mainTagName": "Java4"
+    }
+]
+```
+
+<br><br>
