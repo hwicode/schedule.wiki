@@ -682,3 +682,215 @@
    + 204 No Content
 
 <br><br>
+
+#### 서브 과제의 상태를 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/daily-todo-lists/{dailyToDoListId}/tasks/{taskId}/subtasks/{subTaskId}/status
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "taskName": "과제",
+    "subTaskName": "서브 과제",
+    "subTaskStatus": "PROGRESS"
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "taskName": "과제",
+    "modifiedTaskStatus": "PROGRESS",
+    "modifiedSubTaskStatus": "PROGRESS"
+}
+```
+
+<br><br>
+
+#### 서브 과제의 이름을 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/tasks/{taskId}/subtasks/{subTaskId}/name
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "subTaskName": "서브 과제",
+    "newSubTaskName": "새로운 서브 과제",
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "taskId": 7,
+    "newSubTaskName": "새로운 서브 과제",
+}
+```
+
+<br><br>
+
+#### 복습 주기를 조회하는 요청
+
+**GET** &nbsp; /dailyschedule/review-cycles
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 200 OK
+
+```json
+[
+    {
+        "id": 1,
+        "name": "복습 주기 1번",
+        "reviewCycleDates": [1, 4, 7, 10, 12]
+    },
+    {
+        "id": 2,
+        "name": "복습 주기 2번",
+        "reviewCycleDates": [1, 4, 7, 10, 12]
+    }
+]
+```
+
+<br><br>
+
+#### 복습 주기를 추가하는 요청
+
+**POST** &nbsp; /dailyschedule/review-cycles
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{   
+    "reviewCycleName": "복습 주기 3번",
+    "cycle": [1, 5, 10]
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{
+    "reviewCycleId": 3,
+    "reviewCycleName": "복습 주기 3번",
+    "cycle": [1, 5, 10]
+}
+```
+
+<br><br>
+
+#### 복습 주기의 이름을 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/review-cycles/{reviewCycleId}/name
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "newreviewCycleName": "새로운 복습 주기",
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "reviewCycleId": 3,
+    "newreviewCycleName": "새로운 복습 주기"
+}
+```
+
+#### 복습 주기의 주기를 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/review-cycles/{reviewCycleId}/cycle
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "cycle": [1, 5, 10, 14]
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "reviewCycleId": 3,
+    "cycle": [1, 5, 10, 14]
+}
+```
+
+#### 복습 주기를 삭제하는 요청
+
+**DELETE** &nbsp; /dailyschedule/review-cycles/{reviewCycleId}
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 204 No Content
+
+<br><br>
+
+#### 복습할 과제를 추가하는 요청
+
+**POST** &nbsp; /dailyschedule/tasks/{taskId}/review
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{   
+    "reviewCycleId": 3,
+    "startDate": "2024-05-18"
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{
+    "taskId": 7
+}
+```
+
+<br><br>
+
+#### 과제의 복습을 취소하는 요청
+
+**DELETE** &nbsp; /dailyschedule/tasks/{taskId}/review
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 204 No Content
+
+<br><br>
