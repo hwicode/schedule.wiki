@@ -1301,3 +1301,133 @@
    + 204 No Content
 
 <br><br>
+
+#### 태그를 통해 계획표를 검색하는 요청
+
+**GET** &nbsp; /search/daily-tag-lists
+
++ request
+    + query param 
+        + tagId=1
+        + lastDailyTagListId=7
+            + lastDailyTagListId가 없는 경우에는 첫 번째 페이지 요청
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 200 OK
+
+```json
+[
+    {
+        "id": 6,
+        "yearAndMonthAndDay": "2023-11-06",
+        "mainTagName": "Java6",
+        "userId": 1
+    },
+    {
+        "id": 5,
+        "yearAndMonthAndDay": "2023-11-05",
+        "mainTagName": "Java5",
+        "userId": 1
+    },
+    {
+        "id": 4,
+        "yearAndMonthAndDay": "2023-11-04",
+        "mainTagName": "Java4",
+        "userId": 1
+    },
+    {
+        "id": 3,
+        "yearAndMonthAndDay": "2023-11-03",
+        "mainTagName": "Java3",
+        "userId": 1
+    },
+    {
+        "id": 2,
+        "yearAndMonthAndDay": "2023-11-02",
+        "mainTagName": "Java2",
+        "userId": 1
+    },
+    {
+        "id": 1,
+        "yearAndMonthAndDay": "2023-11-01",
+        "mainTagName": "Java1",
+        "userId": 1
+    }
+]
+```
+
+<br><br>
+
+#### 태그를 통해 메모를 검색하는 요청
+
+**GET** &nbsp; /search/memos
+
++ request
+    + query param 
+        + tagId=1
+        + lastMemoId=13
+            + lastMemoId가 없는 경우에는 첫 번째 페이지 요청
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 200 OK
+
+```json
+[
+    {
+        "id": 12,
+        "text": "Java3",
+        "userId": 1
+    },
+    {
+        "id": 11,
+        "text": "Java2",
+        "userId": 1
+    },
+    {
+        "id": 10,
+        "text": "Java1",
+        "userId": 1
+    },
+    {
+        "id": 9,
+        "text": "wwwwkkk'wwwwdn",
+        "userId": 1
+    },
+    {
+        "id": 8,
+        "text": "ifnakdnwqiwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwkkk'wwwwdn",
+        "userId": 1
+    },
+    {
+        "id": 7,
+        "text": "ifnsifejsmfkdsmdndjdsmdkwndwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjwqndjidsokfmdskfmakdnwqiwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwkkk'wwwwdn",
+        "userId": 1
+    },
+    {
+        "id": 6,
+        "text": "ifnsifejsmfkdsmdndjdsmdkwndjdsdjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjwqndjidsokfmdskfmakdnwqiwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwkkk'wwwwdn",
+        "userId": 1
+    },
+    {
+        "id": 5,
+        "text": "ifnsifejsmfkdsmdndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjwqndjidsokfmdskfmakdnwqiwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwkkk'wwwwdn",
+        "userId": 1
+    },
+    {
+        "id": 4,
+        "text": "ifnsifejsmfkdsmdkwndjdsmdkwndjdsmdkwndsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndkwndjdsmdkwndjdsmdkwndjwqndjidsokfmdskfmakdnwqiwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwdn",
+        "userId": 1
+    },
+    {
+        "id": 3,
+        "text": "ifnsifejsmfkdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndwwwwwdn",
+        "userId": 1
+    }
+]
+```
+
+<br><br>
