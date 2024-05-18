@@ -1302,7 +1302,7 @@
 
 <br><br>
 
-#### 태그를 통해 계획표를 검색하는 요청
+#### 특정 태그를 가진 계획표를 검색하는 요청
 
 **GET** &nbsp; /search/daily-tag-lists
 
@@ -1360,7 +1360,7 @@
 
 <br><br>
 
-#### 태그를 통해 메모를 검색하는 요청
+#### 특정 태그를 가진 메모를 검색하는 요청
 
 **GET** &nbsp; /search/memos
 
@@ -1499,5 +1499,144 @@
     }
 ]
 ```
+
+<br><br>
+
+## 타임 테이블
+
+#### 계획표의 타임 테이블을 조회하는 요청
+
+**GET** &nbsp; /dailyschedule/timetables
+
++ request
+    + query param 
+        + date=2023-11-30
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 200 OK
+
+```json
+[
+    {
+        "id": 1,
+        "startTime": "2023-11-30T13:00:10",
+        "endTime": "2023-11-30T13:40:38",
+        "subject": null,
+        "taskId": 1,
+        "subTaskId": null
+    },
+    {
+        "id": 2,
+        "startTime": "2023-11-30T14:00:10",
+        "endTime": "2023-11-30T14:40:38",
+        "subject": null,
+        "taskId": null,
+        "subTaskId": 1
+    },
+    {
+        "id": 3,
+        "startTime": "2023-11-30T15:00:10",
+        "endTime": "2023-11-30T15:40:38",
+        "subject": "rkskek=====",
+        "taskId": null,
+        "subTaskId": null
+    }
+]
+```
+
+<br><br>
+
+#### 학습 시간을 추가하는 요청
+
+**POST** &nbsp; /dailyschedule/timetables/{timeTableId}/learning-times
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "startTime": "2023-11-30T15:00:10"
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{    
+    "learningTimeId": 9,
+    "startTime": "2023-11-30T15:00:10"
+}
+```
+
+<br><br>
+
+#### 학습의 시작 시간을 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/timetables/{timeTableId}/learning-times/{learningTimeId}/start-time
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "startTime": "2023-11-30T15:00:10",
+    "newStartTime": "2023-11-30T14:00:10"
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "newStartTime": "2023-11-30T14:00:10"
+}
+```
+
+<br><br>
+
+#### 학습의 종료 시간을 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/timetables/{timeTableId}/learning-times/{learningTimeId}/end-time
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "startTime": "2023-11-30T15:00:10",
+    "endTime": "2023-11-30T16:00:10"
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "endTime": "2023-11-30T16:00:10"
+}
+```
+
+<br><br>
+
+#### 학습 시간을 삭제하는 요청
+
+**DELETE** &nbsp; /dailyschedule/timetables/{timeTableId}/learning-times/{learningTimeId}
+
++ request
+    + query param 
+        + startTime=2023-11-30T15:00:10
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 204 No Content
 
 <br><br>
