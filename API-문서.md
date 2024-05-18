@@ -1098,3 +1098,139 @@
 ```
 
 <br><br>
+
+#### 계획표에 메모를 추가하는 요청
+
+**POST** &nbsp; /dailyschedule/memos
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{   
+    "dailyTagListId": 18,
+    "text": "텍스트"
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{
+    "dailyTagListId": 18,
+    "memoId": 23,
+    "text": "텍스트"
+}
+```
+
+<br><br>
+
+#### 메모의 텍스트를 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/memos/{memoId}
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "newText": "새로운 텍스트"
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "memoId": 23,
+    "newText": "새로운 텍스트"
+}
+```
+
+<br><br>
+
+#### 메모에 태그들을 추가하는 요청
+
+**POST** &nbsp; /dailyschedule/memos/{memoId}/tags
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "tagIds": [2, 4]
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{
+    "memoId": 23,
+    "tagIds": [2, 4]
+}
+```
+
+<br><br>
+
+#### 메모를 추가할 때, 태그들과 같이 추가하는 요청
+
+**POST** &nbsp; /dailyschedule/memos/tags
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "dailyTagListId": 18,
+    "text": "텍스트",
+    "tagIds": [2, 4]
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{
+    "dailyTagListId": 18,
+    "memoId": 23,
+    "text": "텍스트",
+    "tagIds": [2, 4]
+}
+```
+
+<br><br>
+
+#### 메모에 태그를 삭제하는 요청
+
+**DELETE** &nbsp; /dailyschedule/memos/{memoId}/tags/{tagId}
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 204 No Content
+
+<br><br>
+
+#### 계획표에 메모를 삭제하는 요청
+
+**DELETE** &nbsp; /dailyschedule/memos/{memoId}
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 204 No Content
+
+<br><br>
