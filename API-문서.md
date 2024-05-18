@@ -957,11 +957,105 @@
 
 #### 계획표의 태그들을 조회하는 요청
 
-**GET** &nbsp; /dailyschedule/calendar/daily-todo-lists
+**GET** &nbsp; /dailyschedule/daily-tag-lists
 
 + request
     + query param 
-        + yearMonth=2024-05
+        + date=2024-05-18
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 200 OK
+
+```json
+[
+    {
+        "id": 2,
+        "name": "Java" 
+    },
+    {
+        "id": 3,
+        "name": "Spring"
+    }
+]
+```
+
+<br><br>
+
+#### 계획표에 태그를 추가하는 요청
+
+**POST** &nbsp; /dailyschedule/daily-tag-lists/{dailyTagListId}/tags
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{   
+    "tagId": 4,
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{
+    "dailyTagListId" :18,
+    "tagId":4
+}
+```
+
+<br><br>
+
+#### 계획표에 태그를 삭제하는 요청
+
+**DELETE** &nbsp; /dailyschedule/daily-tag-lists/{dailyTagListId}/tags/{tagId}
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 204 No Content
+
+<br><br>
+
+#### 계획표의 메인 태그를 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/daily-tag-lists/{dailyTagListId}/tags/{tagId}
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "dailyTagListId": 18,
+    "tagId": 2,
+    "mainTagName": "Java"
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "dailyTagListId": 18,
+    "tagId": 2,
+    "mainTagName": "Java"
+}
+```
+
+<br><br>
+
+#### 계획표의 메모들을 조회하는 요청
+
+**GET** &nbsp; /dailyschedule/daily-tag-lists/{dailyTagListId}/memos
+
++ request
     + Authorization 
         + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
 
@@ -972,35 +1066,33 @@
 [
     {
         "id": 1,
-        "yearAndMonthAndDay": "2023-11-01",
-        "totalDifficultyScore": 14,
-        "todayDonePercent": 75,
-        "emoji": "NOT_BAD",
-        "mainTagName": "Java1"
+        "text": "ifnsifejsmfkdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjwqndjidsokfmdskfmakdnwqiwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww;j;j;wwwwwwwwwwwwwwwwwdn",
+        "userId": 1,
+        "memoTagQueryResponses": [
+            {
+                "tagId": 1,
+                "tagName": "태그",
+                "memoId": 1
+            }
+        ]
     },
     {
         "id": 2,
-        "yearAndMonthAndDay": "2023-11-02",
-        "totalDifficultyScore": 12,
-        "todayDonePercent": 65,
-        "emoji": "NOT_BAD",
-        "mainTagName": "Java2"
+        "text": "ifnsifejsmfkdsmdkwnjdsmdkwndjdsmdmdskfmakdnwqiwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwdn",
+        "userId": 1,
+        "memoTagQueryResponses": [
+            {
+                "tagId": 1,
+                "tagName": "태그",
+                "memoId": 2
+            }
+        ]
     },
     {
         "id": 3,
-        "yearAndMonthAndDay": "2023-11-03",
-        "totalDifficultyScore": 13,
-        "todayDonePercent": 85,
-        "emoji": "NOT_BAD",
-        "mainTagName": "Java3"
-    },
-    {
-        "id": 4,
-        "yearAndMonthAndDay": "2023-11-04",
-        "totalDifficultyScore": 12,
-        "todayDonePercent": 100,
-        "emoji": "NOT_BAD",
-        "mainTagName": "Java4"
+        "text": "ifnsifejsmfkdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndjdsmdkwndwwwwwdn",
+        "userId": 1,
+        "memoTagQueryResponses": []
     }
 ]
 ```
