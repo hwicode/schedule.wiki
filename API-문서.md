@@ -205,7 +205,7 @@
 
 <br><br>
 
-#### 일주일 간 몇 일 공부하는 지를 변경하는 요청
+#### 캘린더에서 일주일 간 몇 일 공부하는 지를 변경하는 요청
 
 **PATCH** &nbsp; /calendars/{calendarId}/weeklyStudyDate
 
