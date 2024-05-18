@@ -1234,3 +1234,70 @@
    + 204 No Content
 
 <br><br>
+
+## 태그
+
+#### 태그를 추가하는 요청
+
+**POST** &nbsp; /dailyschedule/tags
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "tagName": "태그 이름",
+}
+```
+
++ response
+   + 201 Created
+
+```json
+{    
+    "tagId": 10,
+    "tagName": "태그 이름"
+}
+```
+
+<br><br>
+
+#### 태그의 이름을 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/tags/{tagId}
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "newTagName": "새로운 태그 이름"
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "tagId": 10,
+    "newTagName": "새로운 태그 이름"
+}
+```
+
+<br><br>
+
+#### 태그를 삭제하는 요청
+
+**DELETE** &nbsp; /dailyschedule/tags/{tagId}
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 204 No Content
+
+<br><br>
