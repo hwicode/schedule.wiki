@@ -496,7 +496,7 @@
 
 + 필드에 올 수 있는 값
     + emoji: GOOD, NOT_BAD, BAD
-    + difficulty: EASY, NORMAL, HARD
+    + review: null 또는 문자열
 
 <br><br>
 
@@ -533,7 +533,7 @@
 
 + 필드에 올 수 있는 값
     + emoji: GOOD, NOT_BAD, BAD
-    + difficulty: EASY, NORMAL, HARD
+    + review: null 또는 문자열
 
 <br><br>
 
@@ -565,6 +565,7 @@
 
 + 필드에 올 수 있는 값
     + emoji: GOOD, NOT_BAD, BAD
+    + review: null 또는 문자열
 
 <br><br>
 
