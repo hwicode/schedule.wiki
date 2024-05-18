@@ -514,6 +514,34 @@
 
 <br><br>
 
+#### 계획표의 정보를 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/daily-todo-lists/{dailyToDoListId}/information
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "review": null,
+    "emoji": "GOOD",
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "dailyToDoListId":18,
+    "modifiedReview":null,
+    "modifiedEmoji":"GOOD"
+}
+```
+
+<br><br>
+
 #### 계획표에 과제를 추가하는 요청
 
 **POST** &nbsp; /dailyschedule/daily-todo-lists/{dailyToDoListId}/tasks
@@ -635,6 +663,34 @@
 {
     "dailyToDoListId": 18,
     "newTaskName": "새로운 과제"
+}
+```
+
+<br><br>
+
+#### 과제의 정보를 변경하는 요청
+
+**PATCH** &nbsp; /dailyschedule/tasks/{taskId}/information
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "priority": SECOND,
+    "importance": "THIRD",
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "taskId":7,
+    "modifiedPriority":"SECOND",
+    "modifiedImportance":"THIRD"
 }
 ```
 
@@ -819,6 +875,8 @@
 }
 ```
 
+<br><br>
+
 #### 복습 주기의 주기를 변경하는 요청
 
 **PATCH** &nbsp; /dailyschedule/review-cycles/{reviewCycleId}/cycle
@@ -842,6 +900,8 @@
     "cycle": [1, 5, 10, 14]
 }
 ```
+
+<br><br>
 
 #### 복습 주기를 삭제하는 요청
 
