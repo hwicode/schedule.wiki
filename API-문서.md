@@ -348,7 +348,6 @@
 
 + 필드에 올 수 있는 값
     + goalStatus : TODO, PROGRESS, DONE
-    + subGoalStatus : TODO, DONE
 
 <br><br>
 
