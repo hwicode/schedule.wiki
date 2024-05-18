@@ -1431,3 +1431,73 @@
 ```
 
 <br><br>
+
+#### 전체 태그를 조회하는 요청
+
+**GET** &nbsp; /search/memos
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 200 OK
+
+```json
+[
+    {
+        "id": 1,
+        "name": "태그"
+    },
+    {
+        "id": 2,
+        "name": "Java"
+    },
+    {
+        "id": 3,
+        "name": "Spring"
+    }
+]
+```
+
+<br><br>
+
+#### 태그로 검색할 때, 검색어 자동 완성 기능 요청
+
+**GET** &nbsp; /search/tags
+
++ request
+    + query param 
+        + nameKeyword=태
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
++ response
+   + 200 OK
+
+```json
+[
+    {
+        "id": 1,
+        "name": "태그"
+    },
+    {
+        "id": 6,
+        "name": "태그2"
+    },
+    {
+        "id": 7,
+        "name": "태그3"
+    },
+    {
+        "id": 8,
+        "name": "태그4"
+    },
+    {
+        "id": 9,
+        "name": "태그5"
+    }
+]
+```
+
+<br><br>
