@@ -205,6 +205,35 @@
 
 <br><br>
 
+#### 일주일 간 몇 일 공부하는 지를 변경하는 요청
+
+**PATCH** &nbsp; /calendars/{calendarId}/weeklyStudyDate
+
++ request
+    + Authorization 
+        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
+
+```json
+{
+    "yearMonth": "2024-05",
+    "weeklyStudyDate": 6,
+}
+```
+
++ response
+   + 200 OK
+
+```json
+{
+    "calendarId":2,
+    "weeklyStudyDate": 6
+}
+```
+
+<br><br>
+
+## 캘린더-목표
+
 #### 캘린더에 목표를 추가하는 요청
 
 **POST** &nbsp; /calendars/goals
@@ -419,34 +448,6 @@
 
 + response
    + 204 No Content
-
-<br><br>
-
-
-#### 일주일 간 몇 일 공부하는 지를 변경하는 요청
-
-**PATCH** &nbsp; /calendars/{calendarId}/weeklyStudyDate
-
-+ request
-    + Authorization 
-        + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
-
-```json
-{
-    "yearMonth": "2024-05",
-    "weeklyStudyDate": 6,
-}
-```
-
-+ response
-   + 200 OK
-
-```json
-{
-    "calendarId":2,
-    "weeklyStudyDate": 6
-}
-```
 
 <br><br>
 
