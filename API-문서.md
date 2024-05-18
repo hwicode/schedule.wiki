@@ -125,6 +125,10 @@
 }
 ```
 
++ 필드에 올 수 있는 값
+    + goalStatus : TODO, PROGRESS, DONE
+    + subGoalStatus : TODO, DONE
+
 <br><br>
 
 #### 캘린더에 사용되는 계획표를 조회하는 요청
@@ -176,6 +180,10 @@
     }
 ]
 ```
+
++ 필드에 올 수 있는 값
+    + emoji: GOOD, NOT_BAD, BAD
+    + difficulty: EASY, NORMAL, HARD
 
 <br><br>
 
@@ -339,6 +347,10 @@
 }
 ```
 
++ 필드에 올 수 있는 값
+    + goalStatus : TODO, PROGRESS, DONE
+    + subGoalStatus : TODO, DONE
+
 <br><br>
 
 #### 목표를 삭제하는 요청
@@ -433,6 +445,10 @@
 }
 ```
 
++ 필드에 올 수 있는 값
+    + goalStatus : TODO, PROGRESS, DONE
+    + subGoalStatus : TODO, DONE
+
 <br><br>
 
 
@@ -480,6 +496,10 @@
 }
 ```
 
++ 필드에 올 수 있는 값
+    + emoji: GOOD, NOT_BAD, BAD
+    + difficulty: EASY, NORMAL, HARD
+
 <br><br>
 
 #### 오늘의 계획표를 생성하는 요청
@@ -513,6 +533,10 @@
 }
 ```
 
++ 필드에 올 수 있는 값
+    + emoji: GOOD, NOT_BAD, BAD
+    + difficulty: EASY, NORMAL, HARD
+
 <br><br>
 
 #### 계획표의 정보를 변경하는 요청
@@ -540,6 +564,9 @@
     "modifiedEmoji":"GOOD"
 }
 ```
+
++ 필드에 올 수 있는 값
+    + emoji: GOOD, NOT_BAD, BAD
 
 <br><br>
 
@@ -572,6 +599,11 @@
     "taskName": "과제"
 }
 ```
+
++ 필드에 올 수 있는 값
+    + difficulty: EASY, NORMAL, HARD
+    + importance: FIRST, SECOND, THIRD
+    + priority: FIRST, SECOND, THIRD
 
 <br><br>
 
@@ -615,6 +647,9 @@
 }
 ```
 
++ 필드에 올 수 있는 값
+    + taskStatus: TODO, PROGRESS, DONE
+
 <br><br>
 
 #### 과제의 어려움 점수를 변경하는 요청
@@ -641,6 +676,9 @@
     "modifiedDifficulty": "HARD"
 }
 ```
+
++ 필드에 올 수 있는 값
+    + difficulty: EASY, NORMAL, HARD
 
 <br><br>
 
@@ -696,6 +734,10 @@
     "modifiedImportance":"THIRD"
 }
 ```
+
++ 필드에 올 수 있는 값
+    + priority: FIRST, SECOND, THIRD
+    + importance: FIRST, SECOND, THIRD
 
 <br><br>
 
@@ -768,6 +810,10 @@
     "modifiedSubTaskStatus": "PROGRESS"
 }
 ```
+
++ 필드에 올 수 있는 값
+    + taskStatus: TODO, PROGRESS, DONE
+    + subTaskStatus: TODO, PROGRESS, DONE
 
 <br><br>
 
