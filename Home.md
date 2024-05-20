@@ -102,7 +102,7 @@
 
 #### 캘린더 화면
 
-<img src="https://github.com/hwicode/schedule/assets/95541996/5a81d7d2-dc19-4553-b051-500ecba853f2" width="400" height="600">
+<img src="https://github.com/hwicode/schedule/assets/95541996/5264c6ab-2839-4069-98f6-7edbc03912a7" width="600" height="500">
 
 <br><br>
 
