@@ -98,3 +98,26 @@
 
 <br>
 
+## 서비스 화면
+
+#### 캘린더 화면
+
+<img src="https://github.com/hwicode/schedule/assets/95541996/5a81d7d2-dc19-4553-b051-500ecba853f2" width="400" height="600">
+
+<br><br>
+
+#### 계획표 화면
+
+<img src="https://github.com/hwicode/schedule/assets/95541996/d058f80d-fb60-433f-a775-db6c8a4d0d96" width="600" height="500">
+
+<br><br>
+
+#### 로그인 화면
+
+![프론트 로그인 화면](https://github.com/hwicode/schedule/assets/95541996/a09aeaa0-4648-4f40-9ecc-b385a3b61278)
+
+<br><br>
+
+#### 검색 화면
+
+<img src="https://github.com/hwicode/schedule/assets/95541996/fa7fb390-8f24-445f-8606-bfb4de398323" width="600" height="500">
