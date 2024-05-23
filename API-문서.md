@@ -60,6 +60,7 @@
 
 **POST** &nbsp; /auth/logout
 
++ 참고 : 프론트에 저장된 Access token을 따로 삭제해야 한다.
 + request
     + Authorization 
         + Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtZSIsInN1YiI6ImFjY2Vzc1Rva2VuIiwiaWF0IjoxNzE1NzU3ODk2LCJleHAiOjE3MTU3NTc5MDYsInVzZXJJZCI6MX0.2sjqSDrakjcppj7twOBIQqq4koXJkGa7QXEUqAjYT7s
