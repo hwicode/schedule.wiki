@@ -728,7 +728,7 @@
 
 ```json
 {
-    "priority": SECOND,
+    "priority": "SECOND",
     "importance": "THIRD",
 }
 ```
