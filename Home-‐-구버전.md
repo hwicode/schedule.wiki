@@ -71,6 +71,7 @@
 - [DB 페이징](https://github.com/hwicode/schedule/issues/123)
 - [CalendarProviderSerice를 생성한 이유](https://github.com/hwicode/schedule/issues/80)
 - [ReviewDate를 생성한 이유](https://github.com/hwicode/schedule/issues/107)
+- [ReviewCycle에 제1정규화를 적용하지 않은 이유](https://github.com/hwicode/schedule/issues/91)
 
 <br>
 
