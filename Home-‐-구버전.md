@@ -55,6 +55,7 @@
 - [테스트에서 @Transactional 없애게 된 이유](https://github.com/hwicode/schedule/issues/26)
 - [osiv 설정 false로 변경](https://github.com/hwicode/schedule/issues/12)
 - [default_batch_fetch_size를 추가 과정](https://github.com/hwicode/schedule/issues/14)
+- [영속성 컨텍스트와 JPQL의 동작 착각](https://github.com/hwicode/schedule/issues/11)
 
 <br>
 
