@@ -45,6 +45,7 @@
 - [전략 패턴을 통해 외래키 제약 조건을 제거하는 로직 구현](https://github.com/hwicode/schedule/issues/101)
 - [변경 가능성이 있는 서비스 레이어에 인터페이스 적용](https://github.com/hwicode/schedule/issues/36)
 - [컨트롤러에서 요청 받은 DTO를 서비스에서도 사용해도 될까?](https://github.com/hwicode/schedule/issues/16)
+- [유효성 검증을 담당하는 객체 생성](https://github.com/hwicode/schedule/issues/51)
 
 <br>
 
