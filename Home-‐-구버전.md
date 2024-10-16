@@ -72,6 +72,11 @@
 - [CalendarProviderSerice를 생성한 이유](https://github.com/hwicode/schedule/issues/80)
 - [ReviewDate를 생성한 이유](https://github.com/hwicode/schedule/issues/107)
 
+<br>
+
+#### 프로젝트 설계
+- [프로젝트의 컨트롤러들 url 수정](https://github.com/hwicode/schedule/issues/60)
+
 <br><br>
 
 ## 테이블에 매핑된 엔티티
