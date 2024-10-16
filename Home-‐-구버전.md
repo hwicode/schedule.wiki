@@ -76,6 +76,7 @@
 
 #### 프로젝트 설계
 - [프로젝트의 컨트롤러들 url 수정](https://github.com/hwicode/schedule/issues/60)
+- [MDC에 쿼리 카운터와 API 총 소요 시간 추가](https://github.com/hwicode/schedule/issues/89)
 
 <br><br>
 
