@@ -84,6 +84,33 @@
 
 <br><br>
 
+## 중요도가 떨어지는 이슈
+
+<details>
+<summary>세부 내용</summary>
+
+### 도메인
++ [Status를 TaskStatus와 SubTaskStatus로 나눈 이유, DTO에 있던 toEntity() 제거 이유](https://github.com/hwicode/schedule/issues/28)
++ [캘린더 -> Goal, Goal -> SubGoal 이름 변경 기능이 있는 이유](https://github.com/hwicode/schedule/issues/74)
++ [캘린더에 목표 추가 기능이 있는 이유](https://github.com/hwicode/schedule/issues/75)
++ [Goal에 CalendarGoal 삭제 기능이 있는 이유](https://github.com/hwicode/schedule/issues/76)
++ [복습 기능을 위해 ReviewTask를 만든 이유](https://github.com/hwicode/schedule/issues/93)
++ [timetable 패키지를 daily_schedule 패키지로 옮긴 이유](https://github.com/hwicode/schedule/issues/95)
++ [review 패키지에서 애그리게잇의 양방향 의존성 제거](https://github.com/hwicode/schedule/issues/99)
++ [Goal에서 CalendarGoal를 삭제하는 기능을 없앤 이유](https://github.com/hwicode/schedule/issues/106)
++ [메모에 태그를 추가할 때 갯수 제한을 둠](https://github.com/hwicode/schedule/issues/113)
+
+<br><br>
+
+### MySQL
++ [LearningTime에 있는 task 외래키 연관관계 제거 (전략 패턴을 통해 추후에 리팩토링함)](https://github.com/hwicode/schedule/issues/61)
++ [MySQL DATE -> TIMESTAMP 타입으로 변경한 이유](https://github.com/hwicode/schedule/issues/103)
++ [캘린더 조회 시 쿼리 발생 갯수 적음](https://github.com/hwicode/schedule/issues/117)
++ [daily_schedule 테이블과 DailyChecklist 엔티티에 총 점수와 성취도 필드 추가](https://github.com/hwicode/schedule/issues/118)
+
+</details>
+
+
 ## 테이블에 매핑된 엔티티
 
 #### daily_schedule에 매핑된 엔티티들
