@@ -75,10 +75,11 @@
 
 <br>
 
-#### 프로젝트 설계
+#### 기타
 - [프로젝트의 컨트롤러들 url 수정](https://github.com/hwicode/schedule/issues/60)
 - [MDC에 쿼리 카운터와 API 총 소요 시간 추가](https://github.com/hwicode/schedule/issues/89)
 - [HTTP GET 메서드를 사용해서 리소스를 생성한 부분, 생성 기능과 조회 기능으로 나눔](https://github.com/hwicode/schedule/issues/129)
+- [태그 검색어 자동 완성 기능](https://github.com/hwicode/schedule/issues/126)
 
 <br><br>
 
