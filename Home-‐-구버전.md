@@ -108,8 +108,26 @@
 + [캘린더 조회 시 쿼리 발생 갯수 적음](https://github.com/hwicode/schedule/issues/117)
 + [daily_schedule 테이블과 DailyChecklist 엔티티에 총 점수와 성취도 필드 추가](https://github.com/hwicode/schedule/issues/118)
 
+<br><br>
+
+### 기타
++ [@Valid, @Validated 테스트 작성](https://github.com/hwicode/schedule/issues/87)
++ [DTO에서 복습 주기를 받을 때, 중복된 값을 없애기 위해 Set 자료 구조를 사용함](https://github.com/hwicode/schedule/issues/109)
+
+<br><br>
+
+### 취소된 기능
++ [컨트롤러에서 잘못 사용된 애노테이션 수정](https://github.com/hwicode/schedule/issues/63)
++ [DataHelper에서 dto 생성 기능 삭제](https://github.com/hwicode/schedule/issues/64)
++ [외부에서 발생한 에러를 담당하는 NotValidExternalRequestException 생성](https://github.com/hwicode/schedule/issues/67)
++ [response dto에 애노테이션 삭제함](https://github.com/hwicode/schedule/issues/69)
++ [캘린더 패키지에서 잘못 사용된 url 및 http method 수정](https://github.com/hwicode/schedule/issues/85)
++ [NotValidExternalRequestException 삭제](https://github.com/hwicode/schedule/issues/102)
++ [모든 DTO들을 서비스 레이어로 옮김 (취소됨)](https://github.com/hwicode/schedule/issues/104)
+
 </details>
 
+<br><br>
 
 ## 테이블에 매핑된 엔티티
 
