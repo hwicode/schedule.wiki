@@ -84,7 +84,7 @@
 
 <br><br>
 
-## 중요도가 떨어지는 이슈
+### 중요도가 떨어지는 이슈
 
 <details>
 <summary>세부 내용</summary>
