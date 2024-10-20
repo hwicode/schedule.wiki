@@ -106,7 +106,7 @@
 ### MySQL
 + [LearningTime에 있는 task 외래키 연관관계 제거 (전략 패턴을 통해 추후에 리팩토링함)](https://github.com/hwicode/schedule/issues/61)
 + [MySQL DATE -> TIMESTAMP 타입으로 변경한 이유](https://github.com/hwicode/schedule/issues/103)
-+ [캘린더 조회 시 쿼리 발생 갯수 적음](https://github.com/hwicode/schedule/issues/117)
++ [캘린더 조회 시 쿼리 발생 갯수](https://github.com/hwicode/schedule/issues/117)
 + [daily_schedule 테이블과 DailyChecklist 엔티티에 총 점수와 성취도 필드 추가](https://github.com/hwicode/schedule/issues/118)
 
 <br><br>
