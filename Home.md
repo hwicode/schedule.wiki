@@ -33,7 +33,7 @@
 ## 프로젝트 주요 고민
 
 #### DDD
-- 애그리게잇을 어떻게 구성해야 할까?
+- 애그리게잇을 어떻게 구성해야 할까? -> 도메인에 대한 이해가 부족하다는 뜻
 - [애그리게잇 양방향 의존성 제거](https://github.com/hwicode/schedule/issues/105)
 - [하나의 DB 테이블에 여러 개의 엔티티 매핑](https://github.com/hwicode/schedule/issues/29)
 - [하나의 바운디드 컨텍스트를 둘로 나눠야 하는 지에 대한 고민](https://github.com/hwicode/schedule/issues/65)
