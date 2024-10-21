@@ -1,2 +1,2 @@
-<img src="https://github.com/hwicode/schedule/assets/95541996/2e3141a2-f89c-4d17-98e0-1b9026557491" width="800" height="500">
+<img src="https://github.com/user-attachments/assets/24051b65-062f-45a4-b145-c83f4f0b30b0" width="800" height="500">
 
